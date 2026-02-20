@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.zinp {
+    border: solid 2px white;
+    border-radius:1pc;
+}
+
+input, textarea {
+    text-decoration: none;
+    color: white;
+}
